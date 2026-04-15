@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>exxon-test-framework</id>
+    <version>2.0.0</version>
+    <authors>EMOrg-Prd - Monich, Guilherme</authors>
+    <projectUrl>https://github.com/EMOrg-Prd/exxon-test-framework</projectUrl>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/EMOrg-Prd/exxon-test-framework" commit="1877a5b606fcdded5e9fb32ea8f1a6228321a434" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="AutoMapper" version="16.1.1" exclude="Build,Analyzers" />
+        <dependency id="EFCore.BulkExtensions" version="9.0.2" exclude="Build,Analyzers" />
+        <dependency id="MSTest" version="4.2.1" exclude="Build,Analyzers" />
+        <dependency id="MSTest.TestAdapter" version="4.2.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore" version="9.0.11" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.4" exclude="Build,Analyzers" />
+        <dependency id="PdfSharp" version="6.2.3" exclude="Build,Analyzers" />
+        <dependency id="RestSharp" version="113.0.0" exclude="Build,Analyzers" />
+        <dependency id="log4net" version="3.2.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <contentFiles>
+      <files include="any/net9.0/testhost.exe" buildAction="Content" />
+      <files include="any/net9.0/testhost.dll" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\gomonic\source\repos\exxon-test-framework\ExxonTestFramework\bin\Debug\net9.0\ExxonTestFramework.runtimeconfig.json" target="lib\net9.0\ExxonTestFramework.runtimeconfig.json" />
+    <file src="C:\Users\gomonic\source\repos\exxon-test-framework\ExxonTestFramework\bin\Debug\net9.0\ExxonTestFramework.dll" target="lib\net9.0\ExxonTestFramework.dll" />
+    <file src="C:\Users\gomonic\.nuget\packages\microsoft.testplatform.testhost\18.3.0\build\net8.0\x64\testhost.exe" target="content\testhost.exe" />
+    <file src="C:\Users\gomonic\.nuget\packages\microsoft.testplatform.testhost\18.3.0\build\net8.0\x64\testhost.exe" target="contentFiles\any\net9.0\testhost.exe" />
+    <file src="C:\Users\gomonic\.nuget\packages\microsoft.testplatform.testhost\18.3.0\build\net8.0\x64\testhost.dll" target="content\testhost.dll" />
+    <file src="C:\Users\gomonic\.nuget\packages\microsoft.testplatform.testhost\18.3.0\build\net8.0\x64\testhost.dll" target="contentFiles\any\net9.0\testhost.dll" />
+  </files>
+</package>

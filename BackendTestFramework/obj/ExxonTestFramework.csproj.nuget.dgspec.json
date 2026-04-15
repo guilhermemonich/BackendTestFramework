@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Guilherme\\06-Projetos\\exxon-test-framework\\exxon-test-framework\\ExxonTestFramework\\ExxonTestFramework.csproj": {}
+  },
+  "projects": {
+    "C:\\Guilherme\\06-Projetos\\exxon-test-framework\\exxon-test-framework\\ExxonTestFramework\\ExxonTestFramework.csproj": {
+      "version": "1.2.5",
+      "restore": {
+        "projectUniqueName": "C:\\Guilherme\\06-Projetos\\exxon-test-framework\\exxon-test-framework\\ExxonTestFramework\\ExxonTestFramework.csproj",
+        "projectName": "exxon-test-framework",
+        "projectPath": "C:\\Guilherme\\06-Projetos\\exxon-test-framework\\exxon-test-framework\\ExxonTestFramework\\ExxonTestFramework.csproj",
+        "packagesPath": "C:\\Users\\Guilherme\\.nuget\\packages\\",
+        "outputPath": "C:\\Guilherme\\06-Projetos\\exxon-test-framework\\exxon-test-framework\\ExxonTestFramework\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Guilherme\\06-Projetos\\exxon-test-framework\\exxon-test-framework\\NuGet.Config",
+          "C:\\Users\\Guilherme\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nexus-repo.ssg.xom.cloud/repository/nuget.org-proxy/": {},
+          "https://nuget.pkg.github.com/EMOrg-Prd/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.304\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

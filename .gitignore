@@ -1,0 +1,45 @@
+################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+/ExxonTestFramework/.vs
+/.vs
+/ExxonTestFramework/.vs/ExxonTestFramework/v16/Server/sqlite3
+/ExxonTestFramework/ExxonTestFramework/bin/Debug/netcoreapp2.1
+/ExxonTestFramework/ExxonTestFramework/obj
+/ExxonTestFramework/.vs/ExxonTestFramework/v16/.suo
+/.vs/flcit-chemit-customer-apis-automations/v16/.suo
+/.vs/slnx.sqlite
+/ExxonTestFramework/.vs/ExxonTestFramework/config/applicationhost.config
+/.vs/VSWorkspaceState.json
+/ExxonTestFramework/.vs/ExxonTestFramework/DesignTimeBuild/.dtbcache
+/ExxonTestFramework/ExxonTestFramework/Properties/launchSettings.json
+/ExxonTestFramework/ExxonTestFramework/bin/Debug
+/ExxonTestFramework/ExxonTestFramework/obj
+/ExxonTestFramework/ExxonTestFramework/TestsResources/Obtained.json
+/ExxonTestFramework/ExxonTestFramework/TestsResources/Expected.json
+/ExxonTestFramework/bin/Debug
+/ExxonTestFramework/obj
+/.vs/ExxonTestFramework/v16
+/ExxonTestFramework/TestsResources/Obtained.json
+/ExxonTestFramework/TestsResources/Expected.json
+/ExxonTestFramework/ExxonTestFramework.csproj.user
+/.vs/flcit-chemit-customer-apis-automations/v16/TestStore/0
+/ExxonTestFramework/TestsResources/GetOrdersTests/TC66_InputAccountIdAndDeliveryLocationIdAndCustomerPurcharseOrderAndcreationDateStartAndCreationDateEnd_ExpectReturnAllOrdersInOneMonth.json
+/ExxonTestFramework/TestsResources/GetOrdersTests/TC65_InputAccountIdAndDeliveryLocationIdAndCustomerPurcharseOrderAndcreationDateStartAndCreationDateEnd_ExpectReturnAllOrdersInOneMonth.json
+/ExxonTestFramework/TestsResources/GetOrdersTests/TC96_InputAccountIdAndDeliveryLocationIdAndCustomerPurcharseOrderAndCreationDateStart_EndAndRequestDeliveryDateStart_Expect400InOneWeek.json
+/ExxonTestFramework/TestsResources/GetOrdersTests/TC95_InputAccountIdAndDeliveryLocationIdAndCustomerPurcharseOrderAndCreationDateStart_EndAndRequestDeliveryDateStart_Expect400InOneWeek.json
+/ExxonTestFramework/TestsResources/ObtainedNew.txt
+# NuGet Packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/[Pp]ackages/*
+# except build/, which is used as an MSBuild target.
+!**/[Pp]ackages/build/
+# Uncomment if necessary however generally it will be regenerated when needed
+#!**/[Pp]ackages/repositories.config
+# NuGet v3's project.json files produces more ignorable files
+*.nuget.props
+*.nuget.targets
+/.vs/VSWorkspaceState.json
+/.vs/slnx.sqlite
+/ExxonTestFramework/bin/Release/net9.0

@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<OutputType>Library</OutputType>
+		<RootNamespace>BackendTestFramework</RootNamespace>
+		<PackageId>BackendTestFramework</PackageId>
+		<Version>1.2.5</Version>
+		<RepositoryUrl>https://github.com/guilhermeomonich/BackendTestFramework</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageProjectUrl>https://github.com/guilhermeomonich/BackendTestFramework</PackageProjectUrl>
+		<Authors>Monich, Guilherme</Authors>
+		<Company>Monich</Company>
+		<IsPackable>true</IsPackable>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	</PropertyGroup>
+	<ItemGroup>
+		<None Include="..\.editorconfig" Link=".editorconfig" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="16.1.1" />
+		<PackageReference Include="EFCore.BulkExtensions" Version="9.0.2" />
+		<PackageReference Include="log4net" Version="3.3.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.15" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+		<PackageReference Include="NUnit" Version="4.5.1" />
+		<PackageReference Include="RestSharp" Version="114.0.0" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>exxon-test-framework</id>
+    <version>1.2.5</version>
+    <authors>EMOrg-Prd - Monich, Guilherme</authors>
+    <projectUrl>https://github.com/EMOrg-Prd/exxon-test-framework</projectUrl>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/EMOrg-Prd/exxon-test-framework" commit="34f15eae74138b84088a0a3817307742fafc73b6" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="AutoMapper" version="16.1.1" exclude="Build,Analyzers" />
+        <dependency id="EFCore.BulkExtensions" version="9.0.2" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore" version="9.0.15" exclude="Build,Analyzers" />
+        <dependency id="NUnit" version="4.5.1" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.4" exclude="Build,Analyzers" />
+        <dependency id="RestSharp" version="114.0.0" exclude="Build,Analyzers" />
+        <dependency id="log4net" version="3.3.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\gomonic\source\repos\exxon-test-framework\ExxonTestFramework\bin\Debug\net9.0\ExxonTestFramework.dll" target="lib\net9.0\ExxonTestFramework.dll" />
+  </files>
+</package>

@@ -1,0 +1,41 @@
+name: Build .NET library
+
+on:
+  push:
+    branches-ignore:
+      - main
+  pull_request:
+    branches: [main, development ]
+
+jobs:
+  build:
+    name: Build package
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+      
+      # Inject Nexus credentials into Nuget runner client
+      - name: Add Nexus source with credentials
+        env:
+          NEXUS_USERNAME: ${{ secrets.NEXUS_USERNAME }}
+          NEXUS_PASSWORD: ${{ secrets.NEXUS_PASSWORD }}
+        run: |
+          dotnet nuget remove source "nexus-feed" || true
+          dotnet nuget add source "https://nexus-repo.ssg.xom.cloud/repository/nuget.org-proxy/" \
+            --name "nexus-feed" \
+            --username "$NEXUS_USERNAME" \
+            --password "$NEXUS_PASSWORD" \
+            --store-password-in-clear-text
+          dotnet nuget list source
+
+      - name: Restore dependencies
+        run: dotnet restore --configfile NuGet.Config
+      
+      - name: Build Project
+        run: dotnet build --no-restore --configuration Release

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>exxon-test-framework</id>
+    <version>1.1.3</version>
+    <authors>Supply System Team - Monich, Guilherme</authors>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/ExxonMobil/exxon-test-framework.git" commit="e09b6ccd628453d2679bdb21909681296b1730a4" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="AutoMapper" version="10.1.1" exclude="Build,Analyzers" />
+        <dependency id="EFCore.BulkExtensions" version="6.5.6" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore" version="6.0.12" exclude="Build,Analyzers" />
+        <dependency id="NUnit" version="3.13.3" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.1" exclude="Build,Analyzers" />
+        <dependency id="PdfSharp" version="1.50.5147" exclude="Build,Analyzers" />
+        <dependency id="RestSharp" version="108.0.2" exclude="Build,Analyzers" />
+        <dependency id="log4net" version="2.0.15" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\gomonic\source\repos\exxon-test-framework\ExxonTestFramework\bin\Debug\net6.0\ExxonTestFramework.dll" target="lib\net6.0\ExxonTestFramework.dll" />
+  </files>
+</package>

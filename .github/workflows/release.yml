@@ -1,0 +1,76 @@
+name: Release .NET library
+
+on:
+  push:
+    branches: [main, development]
+
+jobs:
+  build:
+    name: Build package and publish to GPR
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      packages: write
+
+    env:
+      PROJECT_NAME: ExxonTestFramework
+      GPR_OWNER: EMOrg-Prd
+      GPR_PAT: ${{ secrets.PAT }}
+      NEXUS_USERNAME: ${{ secrets.NEXUS_USERNAME }}
+      NEXUS_PASSWORD: ${{ secrets.NEXUS_PASSWORD }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Configure NuGet sources (GitHub + Nexus)
+        run: |
+          # GitHub Packages
+          dotnet nuget remove source "github-emorg-prd" || true
+          dotnet nuget add source "https://nuget.pkg.github.com/${{ env.GPR_OWNER }}/index.json" \
+            --name "github-emorg-prd" \
+            --username "${{ github.actor }}" \
+            --password "${{ env.GPR_PAT }}" \
+            --store-password-in-clear-text
+
+          # Nexus
+          dotnet nuget remove source "nexus-feed" || true
+          dotnet nuget add source "https://nexus-repo.ssg.xom.cloud/repository/nuget.org-proxy/" \
+            --name "nexus-feed" \
+            --username "${{ env.NEXUS_USERNAME }}" \
+            --password "${{ env.NEXUS_PASSWORD }}" \
+            --store-password-in-clear-text
+
+          dotnet nuget list source
+
+      - name: Restore dependencies
+        run: dotnet restore --configfile NuGet.Config
+
+      - name: Build
+        run: dotnet build --no-restore --configuration Release
+
+      - name: Test
+        run: dotnet test --no-build --verbosity normal --configuration Release
+
+      - name: Pack
+        run: dotnet pack --configuration Release ${{ env.PROJECT_NAME }}
+
+      - name: Validate PAT env
+        run: |
+          if [ -z "${{ env.GPR_PAT }}" ]; then
+            echo "ERRO: secrets.PAT is empty. Configure an classic PAT with write:packages, read:packages and repo, authorized by SSO."
+            exit 1
+          fi
+
+      - name: Publish package to GitHub Packages
+        run: |
+          dotnet nuget push ${{ env.PROJECT_NAME }}/bin/Release/*.nupkg \
+            --skip-duplicate \
+            --api-key "${{ env.GPR_PAT }}" \
+            --source "github-emorg-prd"

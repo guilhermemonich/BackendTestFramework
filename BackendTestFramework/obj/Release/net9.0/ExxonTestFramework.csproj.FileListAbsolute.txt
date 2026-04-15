@@ -1,0 +1,14 @@
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\bin\Release\net9.0\ExxonTestFramework.dll.config
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\bin\Release\net9.0\ExxonTestFramework.deps.json
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\bin\Release\net9.0\ExxonTestFramework.dll
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\bin\Release\net9.0\ExxonTestFramework.pdb
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.csproj.AssemblyReference.cache
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.AssemblyInfoInputs.cache
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.AssemblyInfo.cs
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.csproj.CoreCompileInputs.cache
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.sourcelink.json
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.dll
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\refint\ExxonTestFramework.dll
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ExxonTestFramework.pdb
+C:\Users\gomonic\Source\Repos\exxon-test-framework\ExxonTestFramework\obj\Release\net9.0\ref\ExxonTestFramework.dll
